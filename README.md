@@ -2,6 +2,33 @@
 
 **CampusStudy** is a dedicated front-end web application engineered for university students to organize peer study groups, participate in synchronized virtual study rooms (Pomodoro timers, shared notes, and live chat), and exchange curated academic course resources.
 
+Live Demo: [campus-study-olive.vercel.app](https://campus-study-olive.vercel.app/)
+
+---
+
+## 📸 Screenshots
+
+### Landing Page
+![CampusStudy Landing Page](./docs/screenshots/landing-hero.jpg)
+
+### Student Sign In (with One-Click Demo Credentials)
+![CampusStudy Login Screen](./docs/screenshots/login-screen.jpg)
+
+### Academic Resource Vault
+![CampusStudy Academic Resource Vault](./docs/screenshots/resource-vault-top.jpg)
+
+![CampusStudy Resource Cards & Footer](./docs/screenshots/resource-vault-footer.jpg)
+
+### Student Dashboard & Study Group Creation
+![CampusStudy Student Dashboard](./docs/screenshots/student-dashboard.jpg)
+
+![CampusStudy Create New Study Group Modal](./docs/screenshots/create-study-group-modal.jpg)
+
+### Live Virtual Study Room (Pomodoro Timer & Chat)
+![CampusStudy Study Room Workspace](./docs/screenshots/study-room-workspace.jpg)
+
+![CampusStudy Active Pomodoro Timer & Chat](./docs/screenshots/study-room-active-timer.jpg)
+
 ---
 
 ## 🌟 Key Application Features
@@ -53,8 +80,8 @@
 
 ## 🏗️ Architecture & Component Hierarchy
 
-```
-G:\project(JobPilot)\projects\CampusStudy/
+```text
+CampusStudy/
 ├── public/
 ├── src/
 │   ├── components/
@@ -109,12 +136,12 @@ G:\project(JobPilot)\projects\CampusStudy/
 
 ## 🗄️ Future Supabase Integration Blueprint
 The data access layer (`src/services/storageService.ts`) and TypeScript definitions (`src/types/index.ts`) are structured to map directly to Supabase PostgreSQL tables:
-- `profiles` $	o$ `User`
-- `study_groups` $	o$ `StudyGroup`
-- `room_messages` $	o$ `ChatMessage`
-- `study_notes` $	o$ `StudyNote`
-- `resources` $	o$ `ResourceItem`
-- `study_sessions` $	o$ `ScheduledSession`
+- `profiles` → `User`
+- `study_groups` → `StudyGroup`
+- `room_messages` → `ChatMessage`
+- `study_notes` → `StudyNote`
+- `resources` → `ResourceItem`
+- `study_sessions` → `ScheduledSession`
 
 Replacing the `StorageService` functions with `@supabase/supabase-js` database calls will enable full multi-user production synchronization without modifying UI components.
 
@@ -126,9 +153,10 @@ Replacing the `StorageService` functions with `@supabase/supabase-js` database c
 * **Node.js** (v18.0 or higher)
 * **npm** (v9.0 or higher)
 
-### Step 1: Navigate to Project Directory
+### Step 1: Clone & Navigate to Project Directory
 ```bash
-cd "G:\project(JobPilot)\projects\CampusStudy"
+git clone https://github.com/muzzammilmr790-cmd/CampusStudy.git
+cd CampusStudy
 ```
 
 ### Step 2: Install Dependencies
